@@ -1,0 +1,28 @@
+# AI-Based Smart Agricultural Decision Support System
+
+Uses Deep Learning, Machine Learning and Agentic AI to check land suitability, recommend a crop, estimate yield and advise irrigation.
+
+## Project Links
+- **Code:**https://drive.google.com/file/d/1iDnKrcqyLIuy77k1kNCF8agB_Ku_ZJ3_/view?usp=sharing
+- **EuroSAT original source:** https://www.kaggle.com/datasets/waseemalastal/eurosat-rgb-dataset
+
+## Datasets
+- EuroSAT RGB: 27,000 satellite images in 10 classes
+- Crop recommendation data
+- Yield and irrigation data
+- Weather data from the Open-Meteo API
+
+## Tools
+Python, TensorFlow/Keras, scikit-learn, pandas, NumPy, Streamlit
+
+## Results
+| Model | Result |
+|---|---|
+| Land analysis (MobileNetV3) | 81.70% accuracy |
+| Crop recommendation | 81% accuracy |
+| Yield prediction | R² = 0.93 |
+| Irrigation recommendation | 75.68% accuracy |
+
+
+
+**Guide:** Dr. Satya Kiranmai Tadepalli
